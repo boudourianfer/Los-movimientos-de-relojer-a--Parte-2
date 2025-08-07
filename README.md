@@ -1,1 +1,3 @@
-# Los-movimientos-de-relojer-a--Parte-2
+# Los-movimientos-de-relojería--Parte-2
+Existen otros sistemas que aplican al eje polar una rueda dentada helicoidal y un tornillo sinfín. Es posible impartir al sinfín una rotación precisa utilizando mecanismos de relojería impulsados por resortes, pesas o motores eléctricos de corriente alterna tipo sincrónico, cuya velocidad es constante gracias al período de la corriente eléctrica de red.
+Los ensayos con dispositivos impulsados por motores de gramófono o por relojes de cuerda con fuerza proporcionada por resortes o pesas no arrojaron resultados satisfactorios. Las cuerdas deben reponerse frecuentemente durante las exposiciones y, cuando se reemplazan por pesas, la marcha se torna irregular debido a la variación del ángulo horario. Incluso con sistemas balanceados, los reguladores centrífugos son sensibles a cambios de temperatura y al viento.
